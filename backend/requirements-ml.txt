@@ -1,0 +1,10 @@
+# PlanMyDay AI — Optional Local Hugging Face ML Dependencies
+# Install these to run real neural embeddings, zero-shot classification,
+# and local Temperature / Top-K / Top-P sampling experiments on CPU/GPU.
+# Without these installed, the app still runs cleanly with clearly labelled
+# statistical/deterministic fallbacks.
+torch>=2.4.0
+transformers>=4.46.0
+sentence-transformers>=3.3.0
+sentencepiece>=0.2.0
+protobuf>=4.25.0

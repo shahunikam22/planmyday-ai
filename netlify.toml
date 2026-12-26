@@ -1,0 +1,15 @@
+# Netlify config — Frontend ONLY (React SPA in frontend/dist)
+# IMPORTANT: Netlify does NOT run the Python FastAPI + FAISS backend.
+# Deploy backend/ separately (e.g. Render / Railway / HF Spaces Docker),
+# then set VITE_API_BASE_URL in Netlify Site Settings -> Environment Variables
+# to your deployed backend URL (e.g. https://planmyday-ai.onrender.com).
+
+[build]
+  base = "frontend"
+  command = "npm run build"
+  publish = "dist"
+
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200

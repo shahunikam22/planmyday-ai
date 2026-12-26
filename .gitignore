@@ -1,0 +1,32 @@
+# Environments & secrets
+.env
+.venv/
+venv/
+*.env.local
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.coverage
+
+# Data & local vector indices
+backend/data/*.db
+backend/data/*.db-journal
+backend/data/*.db-shm
+backend/data/*.db-wal
+backend/data/faiss_*.index
+backend/data/faiss_*.json
+backend/data/.jwt_dev_secret
+backend/data/password_resets_dev.log
+*.sqlite3
+
+# Node / Frontend
+frontend/node_modules/
+.netlify
+# Note: frontend/dist is built so start.bat works with ONLY Python installed!
+# If you customize the frontend, rebuild with: npm run build
+.DS_Store
+Thumbs.db
+*.log
