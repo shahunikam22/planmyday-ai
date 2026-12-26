@@ -73,7 +73,7 @@ export function ExplorePage() {
           <p className="text-xs font-medium text-[var(--accent-text)] uppercase tracking-wider mb-1">Explore Catalog</p>
           <h1 className="text-2xl sm:text-3xl font-extrabold">Sample Activities Directory</h1>
           <p className="text-sm text-[var(--text-secondary)] mt-1">
-            All 64 activities, estimated INR prices, and time windows are sample workshop data — verify locally before visiting.
+            All 74 activities, estimated INR prices, and time windows are sample workshop data — verify locally before visiting.
           </p>
         </div>
         <StatusBadge mode="sample" />

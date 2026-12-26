@@ -64,7 +64,7 @@ Without these optional large packages installed, the app runs honestly labelled 
 - **Planner (`/planner`)**: Dual mode — Plain Language prompt OR Guided Form (city, group budget, group size, hours, start time, pace, interests, rainy-day toggle).
 - **Plan View (`/plans/:id`)**: Timed itinerary, travel buffers, reasons, per-person & group cost breakdown, schedule validator checks, alternatives drawer, inline edit/reorder/swap/remove, save, delete, share link (`/share/:token`), and full AI Trace modal.
 - **Chat (`/chat`)**: One-click chips and free-text editing for all 7 commands: **cheaper**, **add**, **replace**, **rainy-day**, **shorter**, **alternative**, **explain** + live cost/time snapshot + tool trace per reply.
-- **Explore (`/explore`)**: Browse all **64 clearly labelled sample activities** across Pune (18), Mumbai (12), Bengaluru (12), Delhi (8), Jaipur (7), and Hyderabad (7) with city/category/rain-safe filters and **FAISS ANN semantic search**.
+- **Explore (`/explore`)**: Browse all **74 clearly labelled sample activities** across Pune (18), Mumbai (12), Bengaluru (12), Goa (10), Delhi (8), Jaipur (7), and Hyderabad (7) with city/category/rain-safe filters and **FAISS ANN semantic search**.
 - **Saved (`/saved`)**: Manage saved/bookmarked plans and shared links.
 - **GenAI Lab (`/genai-lab`)**: Interactive workshop playground for all 6 GenAI concepts.
 - **Settings (`/settings`)**: Light/dark theme, user preferences (fed to `get_user_preferences` tool), password change, and auth/environment info.

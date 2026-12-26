@@ -31,6 +31,7 @@ const NAV_ITEMS = [
 const THUMB_SHORTCUTS = [
   { city: "Pune", img: "/images/city-pune.jpg" },
   { city: "Mumbai", img: "/images/city-mumbai.jpg" },
+  { city: "Goa", img: "/images/city-goa.jpg" },
 ];
 
 export function AppShell({ children }: { children: React.ReactNode }) {

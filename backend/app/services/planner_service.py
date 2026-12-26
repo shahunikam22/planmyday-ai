@@ -109,9 +109,33 @@ def _select_activities_within_constraints(
             if len(selected) >= min(3, target_stops):
                 break
 
-    # Sort selected activities mildly by preferred time-of-day flow: morning -> any/afternoon -> evening
+    # Sort selected activities by preferred time-of-day flow while NEVER breaking budget/time via extra zone hops
     time_order = {"morning": 0, "any": 1, "afternoon": 2, "evening": 3}
-    selected.sort(key=lambda a: (time_order.get(a.best_time_of_day, 1), a.transit_hub_zone))
+    by_time = sorted(selected, key=lambda a: (time_order.get(a.best_time_of_day, 1), a.transit_hub_zone))
+    by_zone = sorted(selected, key=lambda a: (a.transit_hub_zone, time_order.get(a.best_time_of_day, 1)))
+
+    def _fits(order: list[Activity]) -> tuple[bool, bool, int, int]:
+        sc = build_timed_schedule(
+            activities=order,
+            group_size=group_size,
+            budget_total_inr=budget_total_inr,
+            duration_hours=duration_hours,
+            pace=pace,
+            rainy_day_mode=rainy_day_mode,
+        )
+        return (
+            sc.total_group_cost_inr <= budget_total_inr,
+            sc.total_minutes <= available_min,
+            sc.total_group_cost_inr,
+            sc.total_minutes,
+        )
+
+    time_ok_b, time_ok_t, _, _ = _fits(by_time)
+    if time_ok_b and time_ok_t:
+        return by_time
+    zone_ok_b, zone_ok_t, _, _ = _fits(by_zone)
+    if zone_ok_b and zone_ok_t:
+        return by_zone
     return selected
 
 

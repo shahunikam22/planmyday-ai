@@ -12,16 +12,16 @@ const QUICK_CHIPS = [
     text: "I have ₹1,000, five hours and three friends. Plan something exciting in Pune.",
   },
   {
+    emoji: "🌴",
+    text: "Sunset beach, Fontainhas walk and coastal snacks in Goa under ₹1,000 for 3 friends",
+  },
+  {
     emoji: "🌧️",
     text: "Rainy-day indoor cafes, museums and games in Mumbai under ₹1,200 for 3 friends",
   },
   {
     emoji: "🔬",
     text: "Science museum, botanical garden & filter coffee in Bengaluru for ₹900, 4 people",
-  },
-  {
-    emoji: "🏰",
-    text: "Heritage arches, street snacks and sunset lake views in Jaipur for ₹800, 4 hours",
   },
 ];
 
@@ -54,6 +54,7 @@ export function LandingPage() {
     { city: "Delhi", count: 8, min_cost_inr: 0, max_cost_inr: 200, indoor_count: 3, image_path: "/images/city-delhi.jpg" },
     { city: "Jaipur", count: 7, min_cost_inr: 0, max_cost_inr: 220, indoor_count: 3, image_path: "/images/city-jaipur.jpg" },
     { city: "Hyderabad", count: 7, min_cost_inr: 0, max_cost_inr: 240, indoor_count: 4, image_path: "/images/city-hyderabad.jpg" },
+    { city: "Goa", count: 10, min_cost_inr: 0, max_cost_inr: 180, indoor_count: 5, image_path: "/images/city-goa.jpg" },
   ];
 
   return (
@@ -119,7 +120,7 @@ export function LandingPage() {
           <div>
             <h2 className="text-lg sm:text-xl font-bold">Popular Cities &amp; Experiences</h2>
             <p className="text-xs text-[var(--text-muted)]">
-              {meta?.total_activities ?? 64} curated sample activities · Estimated INR prices (verify locally)
+              {meta?.total_activities ?? 74} curated sample activities · Estimated INR prices (verify locally)
             </p>
           </div>
           <div className="flex items-center gap-2">

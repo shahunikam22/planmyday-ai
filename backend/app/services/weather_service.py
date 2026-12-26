@@ -13,6 +13,7 @@ CITY_COORDS: dict[str, tuple[float, float]] = {
     "Delhi": (28.6139, 77.2090),
     "Jaipur": (26.9124, 75.7873),
     "Hyderabad": (17.3850, 78.4867),
+    "Goa": (15.4909, 73.8278),
 }
 
 WMO_DESCRIPTIONS: dict[int, tuple[str, bool]] = {

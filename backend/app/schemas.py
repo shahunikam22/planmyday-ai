@@ -11,7 +11,7 @@ from pydantic import BaseModel, ConfigDict, EmailStr, Field
 # Structured LLM Output Schemas (enforced via Pydantic & Gemini response_schema)
 # ---------------------------------------------------------------------------
 
-SUPPORTED_CITIES = ["Pune", "Mumbai", "Bengaluru", "Delhi", "Jaipur", "Hyderabad"]
+SUPPORTED_CITIES = ["Pune", "Mumbai", "Bengaluru", "Delhi", "Jaipur", "Hyderabad", "Goa"]
 INTEREST_CATEGORIES = [
     "heritage",
     "food",
@@ -29,7 +29,7 @@ INTEREST_CATEGORIES = [
 class StructuredPlanIntent(BaseModel):
     """Schema validated when parsing plain-language prompts into planning parameters."""
 
-    city: str = Field(description="One of: Pune, Mumbai, Bengaluru, Delhi, Jaipur, Hyderabad")
+    city: str = Field(description="One of: Pune, Mumbai, Bengaluru, Delhi, Jaipur, Hyderabad, Goa")
     budget_total_inr: int = Field(ge=100, le=100000, description="Total GROUP budget in Indian Rupees")
     budget_is_per_person: bool = Field(
         default=False,

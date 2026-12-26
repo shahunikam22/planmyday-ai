@@ -17,6 +17,27 @@ def test_catalog_has_at_least_50_sample_activities():
         assert acts.status_code == 200
         assert len(acts.json()) >= 15
 
+        goa_acts = client.get("/api/activities?city=Goa")
+        assert goa_acts.status_code == 200
+        assert len(goa_acts.json()) >= 10
+
+
+def test_goa_plan_generation():
+    with TestClient(app) as client:
+        gen = client.post(
+            "/api/plans/generate",
+            json={
+                "prompt": "Sunset beach, Fontainhas walk and coastal snacks in Goa under ₹1,000 for 3 friends"
+            },
+        )
+        assert gen.status_code == 201, gen.text
+        plan = gen.json()
+        assert plan["city"] == "Goa"
+        assert plan["group_size"] == 4
+        assert plan["computed_group_cost_inr"] <= 1000
+        assert len(plan["items"]) >= 2
+        client.delete(f"/api/plans/{plan['id']}")
+
 
 def test_pune_example_plan_and_all_7_chat_commands():
     with TestClient(app) as client:

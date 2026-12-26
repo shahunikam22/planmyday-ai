@@ -235,6 +235,9 @@ def _deterministic_parse_intent(
         "delhi": "Delhi",
         "jaipur": "Jaipur",
         "hyderabad": "Hyderabad",
+        "goa": "Goa",
+        "panaji": "Goa",
+        "panjim": "Goa",
     }
     for alias, canonical in city_aliases.items():
         if re.search(rf"\b{alias}\b", low):

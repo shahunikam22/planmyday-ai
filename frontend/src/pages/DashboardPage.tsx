@@ -84,7 +84,7 @@ export function DashboardPage() {
         {[
           { label: "Plans Created", value: stats?.total_plans ?? 0, icon: PenSquare },
           { label: "Saved Plans", value: stats?.saved_plans ?? 0, icon: Bookmark },
-          { label: "Sample Activities", value: stats?.total_sample_activities ?? 64, icon: Compass },
+          { label: "Sample Activities", value: stats?.total_sample_activities ?? 74, icon: Compass },
           { label: "Shared Links", value: stats?.shared_plans ?? 0, icon: Share2 },
         ].map(({ label, value, icon: Icon }) => (
           <div key={label} className="surface-card rounded-2xl p-4 sm:p-5">

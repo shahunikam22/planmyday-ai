@@ -115,6 +115,7 @@ export function PlannerPage() {
                 "I have ₹1,000, five hours and three friends. Plan something exciting in Pune.",
                 "Rainy day museum, café and games in Bengaluru for 3 people, ₹1,000 budget",
                 "Calm sunset lakeside and street snacks in Hyderabad for a couple, ₹600",
+                "Beach sunset, Fontainhas heritage & coastal café in Goa for 4 friends under ₹1,000",
                 "Half day heritage circuit in Delhi for 4 friends under ₹800",
               ].map((ex) => (
                 <button

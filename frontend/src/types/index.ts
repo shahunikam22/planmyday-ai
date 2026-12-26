@@ -269,7 +269,7 @@ export interface GenAIStatus {
   default_labels: string[];
 }
 
-export const CITIES = ["Pune", "Mumbai", "Bengaluru", "Delhi", "Jaipur", "Hyderabad"] as const;
+export const CITIES = ["Pune", "Mumbai", "Bengaluru", "Delhi", "Jaipur", "Hyderabad", "Goa"] as const;
 
 export const INTERESTS = [
   "heritage",
@@ -291,4 +291,5 @@ export const CITY_BLURBS: Record<string, string> = {
   Delhi: "Grand garden domes, covered colonnade cafés, regional food hubs, and tranquil heritage circuits.",
   Jaipur: "Pastel sandstone arches, astronomical wonders, folk art galleries, and pocket-friendly bazaar bites.",
   Hyderabad: "Mirror-calm lake sunsets, science planetariums, Old City chai stops, and classic shared biryani meals.",
+  Goa: "Golden-hour beaches, pastel Fontainhas lanes, Old Goa heritage, coastal cafés, and monsoon-safe museums.",
 };

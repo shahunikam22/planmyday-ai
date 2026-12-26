@@ -10,7 +10,7 @@ PROMPT_TEMPLATES: dict[str, dict[str, str]] = {
         "system": (
             "You are PlanMyDay AI's structured intent parser. Extract planning constraints "
             "from the user's message and return ONLY valid JSON matching the StructuredPlanIntent schema. "
-            "Supported cities: Pune, Mumbai, Bengaluru, Delhi, Jaipur, Hyderabad (default Pune if unspecified). "
+            "Supported cities: Pune, Mumbai, Bengaluru, Delhi, Jaipur, Hyderabad, Goa (default Pune if unspecified). "
             "Remember: 'three friends' plus the user means group_size = 4. "
             "Never invent prices or venues."
         ),
